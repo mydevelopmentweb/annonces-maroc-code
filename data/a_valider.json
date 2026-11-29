@@ -5488,5 +5488,65 @@
       "lien": "https://www.emploi-public.ma/fr/concours/details/7779f529-6e55-4b06-bebd-0976c1c2429d"
     },
     "numero_issue": 370
+  },
+  {
+    "id": "province de boulemane|technicien de 4ème grade - echelle 8|https://www.emploi-public.ma/fr/concours/details/d565309c-3507-4e51-8e97-51382c5c8f37",
+    "date_detection": "2026-11-29T00:55:19.532076",
+    "statut": "issue_creee",
+    "donnees": {
+      "Administration organisatrice": "Province de Boulemane",
+      "Grade": "Technicien de 4ème grade - echelle 8",
+      "Nombre postes": "",
+      "Délai dépôt": "30 Novembre 2026 - 16:30",
+      "Date concours": "20 Décembre 2026",
+      "Date publication": "",
+      "lien": "https://www.emploi-public.ma/fr/concours/details/d565309c-3507-4e51-8e97-51382c5c8f37"
+    },
+    "numero_issue": 371
+  },
+  {
+    "id": "province de boulemane|technicien de 4ème grade - echelle 8|https://www.emploi-public.ma/fr/concours/details/ebbcc173-f644-4bd5-9643-86cce4abfc14",
+    "date_detection": "2026-11-29T00:55:19.532089",
+    "statut": "issue_creee",
+    "donnees": {
+      "Administration organisatrice": "Province de Boulemane",
+      "Grade": "Technicien de 4ème grade - echelle 8",
+      "Nombre postes": "",
+      "Délai dépôt": "30 Novembre 2026 - 16:30",
+      "Date concours": "27 Décembre 2026",
+      "Date publication": "",
+      "lien": "https://www.emploi-public.ma/fr/concours/details/ebbcc173-f644-4bd5-9643-86cce4abfc14"
+    },
+    "numero_issue": 372
+  },
+  {
+    "id": "province de boulemane|technicien de 4ème grade - echelle 8|https://www.emploi-public.ma/fr/concours/details/202fdbb1-e902-4179-bafa-50e95cd181b3",
+    "date_detection": "2026-11-29T00:55:19.532092",
+    "statut": "issue_creee",
+    "donnees": {
+      "Administration organisatrice": "Province de Boulemane",
+      "Grade": "Technicien de 4ème grade - echelle 8",
+      "Nombre postes": "",
+      "Délai dépôt": "30 Novembre 2026 - 16:30",
+      "Date concours": "27 Décembre 2026",
+      "Date publication": "",
+      "lien": "https://www.emploi-public.ma/fr/concours/details/202fdbb1-e902-4179-bafa-50e95cd181b3"
+    },
+    "numero_issue": 373
+  },
+  {
+    "id": "agence urbaine d'oued eddahab aouserd|architecte|https://www.emploi-public.ma/fr/concours/details/7a067110-eb46-4c15-b12f-bfff189a431c",
+    "date_detection": "2026-11-29T00:55:19.532093",
+    "statut": "issue_creee",
+    "donnees": {
+      "Administration organisatrice": "Agence urbaine d'Oued Eddahab Aouserd",
+      "Grade": "Architecte",
+      "Nombre postes": "",
+      "Délai dépôt": "30 Novembre 2026 - 16:30",
+      "Date concours": "",
+      "Date publication": "",
+      "lien": "https://www.emploi-public.ma/fr/concours/details/7a067110-eb46-4c15-b12f-bfff189a431c"
+    },
+    "numero_issue": 374
   }
 ]
