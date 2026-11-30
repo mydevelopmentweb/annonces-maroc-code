@@ -5548,5 +5548,65 @@
       "lien": "https://www.emploi-public.ma/fr/concours/details/7a067110-eb46-4c15-b12f-bfff189a431c"
     },
     "numero_issue": 374
+  },
+  {
+    "id": "fonds hassan ii pour le developpement économique et social|chargé des applications informatiques|https://www.emploi-public.ma/fr/concours/details/b050a3cb-668c-48a2-8d68-3f313c988930",
+    "date_detection": "2026-11-30T05:00:49.985508",
+    "statut": "issue_creee",
+    "donnees": {
+      "Administration organisatrice": "Fonds hassan II pour le developpement économique et social",
+      "Grade": "Chargé des Applications Informatiques",
+      "Nombre postes": "",
+      "Délai dépôt": "1 Décembre 2026 - 16:00",
+      "Date concours": "",
+      "Date publication": "",
+      "lien": "https://www.emploi-public.ma/fr/concours/details/b050a3cb-668c-48a2-8d68-3f313c988930"
+    },
+    "numero_issue": 375
+  },
+  {
+    "id": "université sidi mohamed ben abdellah -fès-|maître de conférences grade a - echelle 11|https://www.emploi-public.ma/fr/concours/details/461e83cd-b47e-4e71-9588-1f1241299320",
+    "date_detection": "2026-11-30T05:00:49.985524",
+    "statut": "issue_creee",
+    "donnees": {
+      "Administration organisatrice": "Université Sidi Mohamed Ben Abdellah -Fès-",
+      "Grade": "Maître de conférences grade A - echelle 11",
+      "Nombre postes": "",
+      "Délai dépôt": "1 Décembre 2026 - 16:30",
+      "Date concours": "9 Décembre 2026",
+      "Date publication": "",
+      "lien": "https://www.emploi-public.ma/fr/concours/details/461e83cd-b47e-4e71-9588-1f1241299320"
+    },
+    "numero_issue": 376
+  },
+  {
+    "id": "institut marocain de normalisation|technicien de 4ème grade - echelle 8|https://www.emploi-public.ma/fr/concours/details/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+    "date_detection": "2026-11-30T05:00:49.985528",
+    "statut": "issue_creee",
+    "donnees": {
+      "Administration organisatrice": "Institut Marocain de Normalisation",
+      "Grade": "Technicien de 4ème grade - echelle 8",
+      "Nombre postes": "",
+      "Délai dépôt": "1 Décembre 2026 - 16:30",
+      "Date concours": "5 Décembre 2026",
+      "Date publication": "",
+      "lien": "https://www.emploi-public.ma/fr/concours/details/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43"
+    },
+    "numero_issue": 377
+  },
+  {
+    "id": "office national des hydrocarbures et des mines|expert en évaluation et en développement de projet miniers ( rang directeur)|https://www.emploi-public.ma/fr/concours/details/5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+    "date_detection": "2026-11-30T05:00:49.985531",
+    "statut": "issue_creee",
+    "donnees": {
+      "Administration organisatrice": "Office National des Hydrocarbures et des Mines",
+      "Grade": "Expert en évaluation et en développement de projet miniers ( rang directeur)",
+      "Nombre postes": "",
+      "Délai dépôt": "1 Décembre 2026 - 16:30",
+      "Date concours": "",
+      "Date publication": "",
+      "lien": "https://www.emploi-public.ma/fr/concours/details/5ca2f9b3-3d5e-409f-a46e-692dc1610914"
+    },
+    "numero_issue": 378
   }
 ]
